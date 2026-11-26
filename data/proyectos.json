@@ -13,7 +13,7 @@
     "embeds": [],
     "corto": "Diseño y construcción de la escenografía y la iluminación para los dos conciertos de Chiara Scanzerra en Magnolio Sala, un trabajo realizado en equipo en julio de 2025. El proyecto combinó lo manual, lo electrónico y lo digital, desde la construcción de las estructuras hasta la programación de los efectos de más de 1000 luces LED.",
     "largo": [
-      "El proceso comenzó con la construcción de pantallas a medida con MDF, madera y papel de calco. El papel difundía la luz de los LED y daba al escenario una iluminación más suave que la que se logra con pantallas LED convencionales. Las distintas profundidades e inclinaciones de las estructuras permitieron distribuir la luz de diferentes maneras y crear distintas atmósferas a lo largo de los conciertos.",
+      "El proceso comenzó con la construcción de pantallas a medida con MDF, madera y papel de calco. El papel difundía la luz de los LED y daba al escenario una iluminación más suave que la que se logra con pantallas LED convencionales. La profundidad y la inclinación de las estructuras permitieron variar la distribución de la luz y crear distintas atmósferas a lo largo de los conciertos.",
       "Se cablearon más de 1000 luces LED y las pantallas se controlaron con un ESP32. Los efectos de cada canción se prepararon con WLED y TouchDesigner. Durante el montaje en Magnolio Sala se coordinó con el equipo técnico para que las luces de la sala acompañaran los efectos ya programados."
     ],
     "portada": "proyectos/chiara-magnolio/portada.jpg",
@@ -88,7 +88,7 @@
     "tags": [],
     "columnas": 2,
     "embeds": [],
-    "corto": "Serie de lámparas que combinan cerámica e iluminación LED, surgidas de una búsqueda por integrar los procesos manuales de la cerámica con la ingeniería y los conocimientos técnicos. Cada pieza se diseña, modela y esmalta a mano, e incorpora un circuito que permite regular el color de la luz.",
+    "corto": "Serie de lámparas que combinan cerámica e iluminación LED. El proyecto nació de la búsqueda de integrar el trabajo manual de la cerámica con la electrónica. Cada pieza se diseña, modela y esmalta a mano, e incorpora un circuito que permite regular el color de la luz.",
     "largo": [
       "El recorrido del cableado se define al diseñar el cuerpo de cada lámpara, para que quede integrado a la forma de la pieza. El cuerpo se arma a mano con placas de cerámica. Una vez modelado, se hornea y se eligen los esmaltes y óxidos que le dan su terminación.",
       "Después se arma el circuito y se colocan las luces LED orientadas hacia el interior. La luz rebota en la cerámica y sale suave y difusa. Cada lámpara tiene uno o más potenciómetros que permiten ajustar el color de la luz según el espacio o el momento."
@@ -119,6 +119,13 @@
         "alt": ""
       },
       {
+        "src": "proyectos/luminarias-ceramica/DSC_7325.jpg",
+        "tipo": "imagen",
+        "loop": false,
+        "portada": false,
+        "alt": ""
+      },
+      {
         "src": "proyectos/luminarias-ceramica/DSC_7440.jpg",
         "tipo": "imagen",
         "loop": false,
@@ -133,13 +140,6 @@
         "alt": ""
       },
       {
-        "src": "proyectos/luminarias-ceramica/DSC_7525.jpg",
-        "tipo": "imagen",
-        "loop": false,
-        "portada": false,
-        "alt": ""
-      },
-      {
         "src": "proyectos/luminarias-ceramica/DSC_7539.jpg",
         "tipo": "imagen",
         "loop": false,
@@ -148,13 +148,6 @@
       },
       {
         "src": "proyectos/luminarias-ceramica/DSC_7563.jpg",
-        "tipo": "imagen",
-        "loop": false,
-        "portada": false,
-        "alt": ""
-      },
-      {
-        "src": "proyectos/luminarias-ceramica/DSC_7637.jpg",
         "tipo": "imagen",
         "loop": false,
         "portada": false,
@@ -203,7 +196,7 @@
     ],
     "columnas": 1,
     "embeds": [],
-    "corto": "Proyecto final de carrera desarrollado junto a Franco Berrutti y Silvina Datz en el Instituto de Ingeniería Eléctrica (FING, Udelar), situado en la intersección entre la ingeniería y la creación artística. Se diseñó un sistema de mapping dinámico para las artes escénicas. El sistema permite que la imagen proyectada siga en tiempo real a un objeto en movimiento.",
+    "corto": "Proyecto final de carrera desarrollado junto a Franco Berrutti y Silvina Datz en el Instituto de Ingeniería Eléctrica (FING, Udelar), situado en la intersección entre la ingeniería y la creación artística. Se diseñó un sistema de mapping dinámico para las artes escénicas. El sistema permite que la imagen proyectada siga en tiempo real a un objeto en movimiento. El sistema se probó junto a estudiantes de la EMAD durante un ensayo de Ladies Football Club.",
     "largo": [
       "En escena, una proyección suele quedar fija sobre una superficie. El objetivo fue que la imagen acompañara a un objeto en movimiento y que el intérprete pudiera cambiar la proyección con sus propios movimientos.",
       "El desarrollo comenzó con cámaras convencionales y continuó con una cámara de eventos y un marcador con luces LED infrarrojas, invisibles para el público. La cámara registra el parpadeo de las luces y el sistema usa esa información para calcular la posición y la orientación del marcador. Con esos datos ajusta la imagen continuamente para que se mantenga dentro del área elegida.",
@@ -270,7 +263,7 @@
     "embeds": [],
     "corto": "Escenografía, visuales y operación de luces para el concierto de Silvia Ana en Inmigrantes, en noviembre de 2025. Una estructura de telas traslúcidas y proyecciones por mapping transformaron un espacio sin pantallas en una superficie escénica.",
     "largo": [
-      "Como en Inmigrantes no había pantallas ni superficies lisas para proyectar, se armó una estructura con varias capas de tela traslúcida. Se colgó un proyector y se ajustó el mapping para que la imagen coincidiera con la superficie elegida.",
+      "Inmigrantes es una sala de conciertos en Montevideo. La sala no tenía pantallas ni superficies aptas para proyectar, así que se armó una estructura con varias capas de tela traslúcida. Se colgó un proyector y se ajustó el mapping a la tela.",
       "El trabajo con Isabella Epstein empezó por escuchar las canciones y buscar qué imágenes podían acompañar a cada una. Las pequeñas animaciones surgieron de los dibujos con acrílico y de las texturas que aparecían al aplastarlo.",
       "En TouchDesigner se combinaron esas animaciones con videos de fondo y se probaron distintas formas de mezclar las imágenes y el color. Después, los fragmentos se editaron en piezas de entre 60 y 70 segundos para cada canción. El trabajo también incluyó la operación de luces durante el concierto."
     ],
@@ -353,9 +346,9 @@
     "tags": [],
     "columnas": 3,
     "embeds": [],
-    "corto": "Visuales y mapping realizados para el brindis de apertura de Superlocal, festival internacional de diseño, a partir de la identidad gráfica creada por el estudio Atolón de Mororoa.",
+    "corto": "Visuales y mapping realizados para el brindis de apertura de Superlocal, Festival Internacional de Diseño en Uruguay, a partir de la identidad gráfica creada por el estudio Atolón de Mororoa.",
     "largo": [
-      "El trabajo consistió en llevar la identidad gráfica de Atolón de Mororoa a piezas en movimiento y proyectarlas con mapping durante el brindis. La selección reúne loops de las visuales y registros de la proyección durante la apertura."
+      "El trabajo consistió en llevar la identidad gráfica de Atolón de Mororoa a piezas en movimiento y proyectarlas con mapping durante el brindis de apertura del festival. La selección reúne loops de las visuales y registros de la proyección durante la apertura."
     ],
     "portada": "proyectos/visuales-superlocal/portada.jpg",
     "preview": "proyectos/visuales-superlocal/previews/portada.mp4",
@@ -419,6 +412,13 @@
       },
       {
         "src": "proyectos/visuales-superlocal/loop-IMG_7771.mp4",
+        "tipo": "video",
+        "loop": true,
+        "portada": false,
+        "alt": ""
+      },
+      {
+        "src": "proyectos/visuales-superlocal/loop-IMG_9488.mp4",
         "tipo": "video",
         "loop": true,
         "portada": false,
