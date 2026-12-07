@@ -1,5 +1,223 @@
 [
   {
+    "slug": "amor-a-las-flores",
+    "titulo": "Amor a las flores",
+    "anio": "2026",
+    "orden": -1,
+    "oculto": false,
+    "equipo": "Circuito, programación y técnica juanto a Sol Peluffo y Juan Diego Orihuela. Diseño de podelo por William Darrell",
+    "tags": [],
+    "columnas": 2,
+    "embeds": [],
+    "corto": "Flor mecánica construida con piezas impresas en 3D y un sistema de engranajes. Al presionar un botón, una ESP32 activa el motor que pone la flor en movimiento.",
+    "largo": [],
+    "portada": "proyectos/amor-a-las-flores/portada.png",
+    "preview": "proyectos/amor-a-las-flores/previews/portada.mp4",
+    "previewMobile": "",
+    "media": [
+      {
+        "src": "proyectos/amor-a-las-flores/BJVY5818.JPG",
+        "tipo": "imagen",
+        "loop": false,
+        "portada": false,
+        "alt": ""
+      },
+      {
+        "src": "proyectos/amor-a-las-flores/IMG_0315.JPG",
+        "tipo": "imagen",
+        "loop": false,
+        "portada": false,
+        "alt": ""
+      },
+      {
+        "src": "proyectos/amor-a-las-flores/IMG_7354-fondo-natural-sin-punto.png",
+        "tipo": "imagen",
+        "loop": false,
+        "portada": false,
+        "alt": ""
+      },
+      {
+        "src": "proyectos/amor-a-las-flores/loop-01-extra.mp4",
+        "tipo": "video",
+        "loop": true,
+        "portada": false,
+        "alt": ""
+      },
+      {
+        "src": "proyectos/amor-a-las-flores/loop-01.mp4",
+        "tipo": "video",
+        "loop": true,
+        "portada": false,
+        "alt": ""
+      },
+      {
+        "src": "proyectos/amor-a-las-flores/loop-flor3d-estabilizado-9fps.gif",
+        "tipo": "imagen",
+        "loop": true,
+        "portada": false,
+        "alt": ""
+      },
+      {
+        "src": "proyectos/amor-a-las-flores/loop-IMG_0377.mp4",
+        "tipo": "video",
+        "loop": true,
+        "portada": false,
+        "alt": ""
+      },
+      {
+        "src": "proyectos/amor-a-las-flores/loop-IMG_7332.mp4",
+        "tipo": "video",
+        "loop": true,
+        "portada": false,
+        "alt": ""
+      }
+    ]
+  },
+  {
+    "slug": "gottapalooza",
+    "titulo": "Rombo - Estructura de luz",
+    "anio": "2026",
+    "orden": 0,
+    "oculto": false,
+    "equipo": "",
+    "tags": [],
+    "columnas": 2,
+    "embeds": [],
+    "corto": "Estructura de luz construida con madera, MDF, tela y píxeles LED para Gottapalooza, un festival de bandas amigas que se realiza en una casa. La estructura, la tela y la iluminación se combinaron para darle al escenario una puesta profesional.",
+    "largo": [],
+    "portada": "proyectos/gottapalooza/portada.jpg",
+    "preview": "proyectos/gottapalooza/previews/portada.mp4",
+    "previewMobile": "",
+    "media": [
+      {
+        "src": "proyectos/gottapalooza/aa.jpg",
+        "tipo": "imagen",
+        "loop": false,
+        "portada": false,
+        "alt": ""
+      },
+      {
+        "src": "proyectos/gottapalooza/bb.jpg",
+        "tipo": "imagen",
+        "loop": false,
+        "portada": false,
+        "alt": ""
+      },
+      {
+        "src": "proyectos/gottapalooza/cc%20(5).jpg",
+        "tipo": "imagen",
+        "loop": false,
+        "portada": false,
+        "alt": ""
+      },
+      {
+        "src": "proyectos/gottapalooza/j%20(1).jpg",
+        "tipo": "imagen",
+        "loop": false,
+        "portada": false,
+        "alt": ""
+      },
+      {
+        "src": "proyectos/gottapalooza/j%20(6).jpg",
+        "tipo": "imagen",
+        "loop": false,
+        "portada": false,
+        "alt": ""
+      },
+      {
+        "src": "proyectos/gottapalooza/j%20(9).jpg",
+        "tipo": "imagen",
+        "loop": false,
+        "portada": false,
+        "alt": ""
+      },
+      {
+        "src": "proyectos/gottapalooza/j%20(10).jpg",
+        "tipo": "imagen",
+        "loop": false,
+        "portada": false,
+        "alt": ""
+      },
+      {
+        "src": "proyectos/gottapalooza/j%20(11).jpg",
+        "tipo": "imagen",
+        "loop": false,
+        "portada": false,
+        "alt": ""
+      },
+      {
+        "src": "proyectos/gottapalooza/loop-01.mp4",
+        "tipo": "video",
+        "loop": true,
+        "portada": false,
+        "alt": ""
+      },
+      {
+        "src": "proyectos/gottapalooza/loop-02.mp4",
+        "tipo": "video",
+        "loop": true,
+        "portada": false,
+        "alt": ""
+      },
+      {
+        "src": "proyectos/gottapalooza/loop-03.mp4",
+        "tipo": "video",
+        "loop": true,
+        "portada": false,
+        "alt": ""
+      },
+      {
+        "src": "proyectos/gottapalooza/loop-04.mp4",
+        "tipo": "video",
+        "loop": true,
+        "portada": false,
+        "alt": ""
+      },
+      {
+        "src": "proyectos/gottapalooza/loop-05.mp4",
+        "tipo": "video",
+        "loop": true,
+        "portada": false,
+        "alt": ""
+      },
+      {
+        "src": "proyectos/gottapalooza/loop-06.mp4",
+        "tipo": "video",
+        "loop": true,
+        "portada": false,
+        "alt": ""
+      },
+      {
+        "src": "proyectos/gottapalooza/loop-08.mp4",
+        "tipo": "video",
+        "loop": true,
+        "portada": false,
+        "alt": ""
+      },
+      {
+        "src": "proyectos/gottapalooza/loop-09.mp4",
+        "tipo": "video",
+        "loop": true,
+        "portada": false,
+        "alt": ""
+      },
+      {
+        "src": "proyectos/gottapalooza/m%20(1).jpg",
+        "tipo": "imagen",
+        "loop": false,
+        "portada": false,
+        "alt": ""
+      },
+      {
+        "src": "proyectos/gottapalooza/m%20(2).jpg",
+        "tipo": "imagen",
+        "loop": false,
+        "portada": false,
+        "alt": ""
+      }
+    ]
+  },
+  {
     "slug": "chiara-magnolio",
     "titulo": "Chiara - Magnolio Sala",
     "anio": "2025",
@@ -112,13 +330,6 @@
         "alt": ""
       },
       {
-        "src": "proyectos/luminarias-ceramica/DSC_7321.jpg",
-        "tipo": "imagen",
-        "loop": false,
-        "portada": false,
-        "alt": ""
-      },
-      {
         "src": "proyectos/luminarias-ceramica/DSC_7325.jpg",
         "tipo": "imagen",
         "loop": false,
@@ -134,6 +345,13 @@
       },
       {
         "src": "proyectos/luminarias-ceramica/DSC_7478.jpg",
+        "tipo": "imagen",
+        "loop": false,
+        "portada": false,
+        "alt": ""
+      },
+      {
+        "src": "proyectos/luminarias-ceramica/DSC_7521.jpg",
         "tipo": "imagen",
         "loop": false,
         "portada": false,
@@ -205,7 +423,7 @@
     ],
     "portada": "proyectos/mapping-dinamico/portada.webp",
     "preview": "proyectos/mapping-dinamico/previews/portada.mp4",
-    "previewMobile": "proyectos/mapping-dinamico/previews/portada-mobile.mp4",
+    "previewMobile": "",
     "media": [
       {
         "src": "proyectos/mapping-dinamico/loop-C1362.mp4",
@@ -355,70 +573,70 @@
     "previewMobile": "proyectos/visuales-superlocal/previews/portada-mobile.mp4",
     "media": [
       {
-        "src": "proyectos/visuales-superlocal/Captura%20de%20pantalla%202026-11-12%20152035.jpg",
+        "src": "proyectos/visuales-superlocal/01-Captura%20de%20pantalla%202026-11-12%20152035.jpg",
         "tipo": "imagen",
         "loop": false,
         "portada": false,
         "alt": ""
       },
       {
-        "src": "proyectos/visuales-superlocal/Captura%20de%20pantalla%202026-11-12%20152105.jpg",
-        "tipo": "imagen",
-        "loop": false,
-        "portada": false,
-        "alt": ""
-      },
-      {
-        "src": "proyectos/visuales-superlocal/Captura%20de%20pantalla%202026-11-12%20152724.jpg",
-        "tipo": "imagen",
-        "loop": false,
-        "portada": false,
-        "alt": ""
-      },
-      {
-        "src": "proyectos/visuales-superlocal/Captura%20de%20pantalla%202026-11-12%20152758.jpg",
-        "tipo": "imagen",
-        "loop": false,
-        "portada": false,
-        "alt": ""
-      },
-      {
-        "src": "proyectos/visuales-superlocal/Captura%20de%20pantalla%202026-11-12%20152826.jpg",
-        "tipo": "imagen",
-        "loop": false,
-        "portada": false,
-        "alt": ""
-      },
-      {
-        "src": "proyectos/visuales-superlocal/loop-finales_finales.5.mp4",
+        "src": "proyectos/visuales-superlocal/02-loop-finales_finales.5.mp4",
         "tipo": "video",
         "loop": true,
         "portada": false,
         "alt": ""
       },
       {
-        "src": "proyectos/visuales-superlocal/loop-finales_finales.10.mp4",
+        "src": "proyectos/visuales-superlocal/03-Captura%20de%20pantalla%202026-11-12%20152105.jpg",
+        "tipo": "imagen",
+        "loop": false,
+        "portada": false,
+        "alt": ""
+      },
+      {
+        "src": "proyectos/visuales-superlocal/04-loop-finales_finales.10.mp4",
         "tipo": "video",
         "loop": true,
         "portada": false,
         "alt": ""
       },
       {
-        "src": "proyectos/visuales-superlocal/loop-IMG_7765.mp4",
+        "src": "proyectos/visuales-superlocal/05-Captura%20de%20pantalla%202026-11-12%20152724.jpg",
+        "tipo": "imagen",
+        "loop": false,
+        "portada": false,
+        "alt": ""
+      },
+      {
+        "src": "proyectos/visuales-superlocal/06-loop-IMG_7765.mp4",
         "tipo": "video",
         "loop": true,
         "portada": false,
         "alt": ""
       },
       {
-        "src": "proyectos/visuales-superlocal/loop-IMG_7771.mp4",
+        "src": "proyectos/visuales-superlocal/07-Captura%20de%20pantalla%202026-11-12%20152758.jpg",
+        "tipo": "imagen",
+        "loop": false,
+        "portada": false,
+        "alt": ""
+      },
+      {
+        "src": "proyectos/visuales-superlocal/08-loop-IMG_7771.mp4",
         "tipo": "video",
         "loop": true,
         "portada": false,
         "alt": ""
       },
       {
-        "src": "proyectos/visuales-superlocal/loop-IMG_9488.mp4",
+        "src": "proyectos/visuales-superlocal/09-Captura%20de%20pantalla%202026-11-12%20152826.jpg",
+        "tipo": "imagen",
+        "loop": false,
+        "portada": false,
+        "alt": ""
+      },
+      {
+        "src": "proyectos/visuales-superlocal/10-loop-IMG_9488.mp4",
         "tipo": "video",
         "loop": true,
         "portada": false,

@@ -9,7 +9,7 @@
 //   fotos, gifs y videos: sueltos en la carpeta o dentro de media/
 //     - se ordenan por nombre (01-..., 02-...)
 //     - "portada.*"  = imagen de portada (no aparece en la galería)
-//     - "loop-*.mp4" = video que se reproduce solo, mudo y en bucle
+//     - "loop-*.mp4" o "02-loop-*.mp4" = video que se reproduce solo, mudo y en bucle
 // Carpetas que empiezan con "_" se ignoran.
 // ============================================================
 const fs = require('fs');
@@ -38,7 +38,7 @@ function medios(d) {
       salida.push({
         src: path.relative(RAIZ, path.join(base, f)).split(path.sep).map(encodeURIComponent).join('/'),
         tipo,
-        loop: /^loop-/i.test(f),
+        loop: /^(?:\d+-)?loop-/i.test(f),
         portada: /^portada\./i.test(f),
       });
     }

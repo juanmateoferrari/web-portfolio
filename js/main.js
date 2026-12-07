@@ -120,12 +120,36 @@ function vistaInfo() {
   </article>${pie()}`;
 }
 
+function distribuirGaleria(galeria) {
+  if (!galeria?.childElementCount || typeof ResizeObserver === 'undefined') return () => {};
+  const elementos = [...galeria.children];
+  const columnas = Number(galeria.dataset.columnas);
+  const distribuir = () => {
+    const espacio = parseFloat(getComputedStyle(galeria).gap);
+    const alturas = Array(columnas).fill(0);
+    for (const elemento of elementos) {
+      const columna = alturas.indexOf(Math.min(...alturas));
+      elemento.style.setProperty('--columna', columna);
+      elemento.style.setProperty('--arriba', `${alturas[columna]}px`);
+      alturas[columna] += elemento.getBoundingClientRect().height + espacio;
+    }
+    galeria.style.setProperty('--alto-galeria', `${Math.max(...alturas) - espacio}px`);
+  };
+  galeria.classList.add('galeria-escalonada');
+  distribuir();
+  const observador = new ResizeObserver(distribuir);
+  observador.observe(galeria);
+  elementos.forEach(elemento => observador.observe(elemento));
+  return () => observador.disconnect();
+}
+
 // Proyecto: encabezado, galería (columnas configurables), texto largo,
 // videos incrustados y link al siguiente.
 function vistaProyecto(slug) {
   const i = proyectos.findIndex(p => p.slug === slug);
   if (i < 0) return vistaInicio();
   const p = proyectos[i], sig = proyectos[(i + 1) % proyectos.length];
+  const columnas = Math.max(1, Math.min(Math.trunc(p.columnas) || 1, p.media.length));
   const meta = [p.anio, p.equipo, ...p.tags].filter(Boolean).map(esc).join(' / ');
   document.title = `${p.titulo} | ${CONFIG.nombre}`;
   app.innerHTML = `
@@ -138,12 +162,14 @@ function vistaProyecto(slug) {
         </div>
         ${p.corto ? `<p>${esc(p.corto)}</p>` : ''}
       </header>
-      <div class="galeria" style="--cols:${Math.min(p.columnas, Math.max(1, p.media.length))}">${p.media.map((m, i) => medio(m, i, p)).join('')}</div>
+      <div class="galeria" data-columnas="${columnas}" style="--cols:${columnas}">${p.media.map((m, i) => medio(m, i, p)).join('')}</div>
       ${p.embeds.map(embed).join('')}
       <div class="texto">${p.largo.map(t => `<p>${esc(t)}</p>`).join('')}</div>
       <a class="siguiente" href="trabajos/${esc(sig.slug)}/">Siguiente: ${esc(sig.titulo)}</a>
     </article>${pie()}`;
 }
+
+let limpiarGaleria = () => {};
 
 // ---------- Navegación y arranque ----------
 
@@ -160,7 +186,9 @@ function navegar() {
   if (visor.open) visor.close();
   cambiarVista(() => {
     limpiarVista();
+    limpiarGaleria();
     slug === 'info' ? vistaInfo() : slug ? vistaProyecto(slug) : vistaInicio();
+    limpiarGaleria = distribuirGaleria(app.querySelector('.galeria'));
     document.documentElement.classList.remove('cargando');
     const p = proyectos.find(p => p.slug === slug);
     const descripcion = p?.corto || 'Escenografía, luz, visuales, objetos e instalaciones interactivas.';
