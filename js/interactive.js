@@ -110,7 +110,7 @@ function portadas(raiz) {
     const candidatos = [...visibles].sort((a, b) =>
       Math.abs(a.getBoundingClientRect().top + a.clientHeight / 2 - innerHeight / 2) -
       Math.abs(b.getBoundingClientRect().top + b.clientHeight / 2 - innerHeight / 2));
-    if (candidatos[0]) reproducir(candidatos[0]);
+    if (candidatos[0]?.paused) reproducir(candidatos[0]);
   };
   const observer = typeof IntersectionObserver === 'undefined' ? null : new IntersectionObserver(entries => {
     entries.forEach(e => {
@@ -132,6 +132,7 @@ function portadas(raiz) {
       tarjeta.addEventListener('focusout', () => parar(v), opciones);
     }
   });
+  if (tactil) window.addEventListener('scroll', elegir, { ...opciones, passive: true });
   document.addEventListener('visibilitychange', () => {
     if (document.hidden) videos.forEach(parar);
     else if (tactil) elegir();

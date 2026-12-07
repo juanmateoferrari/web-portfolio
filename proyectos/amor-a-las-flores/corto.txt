@@ -1,0 +1,1 @@
+Flor mecánica construida con piezas impresas en 3D y un sistema de engranajes. Al presionar un botón, una ESP32 activa el motor que pone la flor en movimiento.
