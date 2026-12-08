@@ -57,6 +57,8 @@ const proyectos = fs.readdirSync(DIR, { withFileTypes: true })
     const portada = m.find(x => x.portada) || m.find(x => x.tipo === 'imagen');
     const preview = path.join(d, 'previews', 'portada.mp4');
     const previewMobile = path.join(d, 'previews', 'portada-mobile.mp4');
+    const previewDeGaleria = m.find(x =>
+      x.tipo === 'video' && !x.portada && x.src === `proyectos/${encodeURIComponent(e.name)}/${encodeURIComponent(info.preview)}`);
     return {
       slug: e.name,
       titulo: info.titulo || e.name,
@@ -70,7 +72,7 @@ const proyectos = fs.readdirSync(DIR, { withFileTypes: true })
       corto: leer(d, 'corto.txt'),
       largo: parrafos(leer(d, 'largo.txt')),
       portada: portada ? portada.src : '',
-      preview: fs.existsSync(preview) ? path.relative(RAIZ, preview).split(path.sep).map(encodeURIComponent).join('/') : '',
+      preview: previewDeGaleria?.src || (fs.existsSync(preview) ? path.relative(RAIZ, preview).split(path.sep).map(encodeURIComponent).join('/') : ''),
       previewMobile: fs.existsSync(previewMobile) ? path.relative(RAIZ, previewMobile).split(path.sep).map(encodeURIComponent).join('/') : '',
       media: m.filter(x => !x.portada).map(x => ({ ...x, alt: info.alt?.[decodeURIComponent(x.src.split('/').pop())] || '' })),
     };
