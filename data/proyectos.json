@@ -12,16 +12,9 @@
     "corto": "Flor mecánica construida con piezas impresas en 3D y un sistema de engranajes. Al presionar un botón, una ESP32 activa el motor que pone la flor en movimiento.",
     "largo": [],
     "portada": "proyectos/amor-a-las-flores/portada.png",
-    "preview": "proyectos/amor-a-las-flores/previews/portada.mp4",
+    "preview": "proyectos/amor-a-las-flores/loop-000.mov",
     "previewMobile": "",
     "media": [
-      {
-        "src": "proyectos/amor-a-las-flores/BJVY5818.JPG",
-        "tipo": "imagen",
-        "loop": false,
-        "portada": false,
-        "alt": ""
-      },
       {
         "src": "proyectos/amor-a-las-flores/IMG_0315.JPG",
         "tipo": "imagen",
@@ -37,14 +30,21 @@
         "alt": ""
       },
       {
-        "src": "proyectos/amor-a-las-flores/loop-01-extra.mp4",
+        "src": "proyectos/amor-a-las-flores/loop-000.mov",
         "tipo": "video",
         "loop": true,
         "portada": false,
         "alt": ""
       },
       {
-        "src": "proyectos/amor-a-las-flores/loop-01.mp4",
+        "src": "proyectos/amor-a-las-flores/loop-01.mov",
+        "tipo": "video",
+        "loop": true,
+        "portada": false,
+        "alt": ""
+      },
+      {
+        "src": "proyectos/amor-a-las-flores/loop-02.mp4",
         "tipo": "video",
         "loop": true,
         "portada": false,
@@ -58,16 +58,16 @@
         "alt": ""
       },
       {
-        "src": "proyectos/amor-a-las-flores/loop-IMG_0377.mp4",
+        "src": "proyectos/amor-a-las-flores/loop-xxxx.mov",
         "tipo": "video",
         "loop": true,
         "portada": false,
         "alt": ""
       },
       {
-        "src": "proyectos/amor-a-las-flores/loop-IMG_7332.mp4",
-        "tipo": "video",
-        "loop": true,
+        "src": "proyectos/amor-a-las-flores/zzz.JPG",
+        "tipo": "imagen",
+        "loop": false,
         "portada": false,
         "alt": ""
       }
@@ -83,10 +83,10 @@
     "tags": [],
     "columnas": 2,
     "embeds": [],
-    "corto": "Estructura de luz construida con madera, MDF, tela y píxeles LED para Gottapalooza, un festival de bandas amigas que se realiza en una casa. La estructura, la tela y la iluminación se combinaron para darle al escenario una puesta profesional.",
+    "corto": "Estructura de luz construida con madera, MDF, tela y píxeles LED. Junto a telas colgadas e iluminadas por focos formaron parte de la escenografía del Gottapalooza, un festival de bandas amigas que se realiza en una casa.",
     "largo": [],
     "portada": "proyectos/gottapalooza/portada.jpg",
-    "preview": "proyectos/gottapalooza/previews/portada.mp4",
+    "preview": "proyectos/gottapalooza/loop-04.mov",
     "previewMobile": "",
     "media": [
       {
@@ -104,7 +104,7 @@
         "alt": ""
       },
       {
-        "src": "proyectos/gottapalooza/cc%20(5).jpg",
+        "src": "proyectos/gottapalooza/cc.jpg",
         "tipo": "imagen",
         "loop": false,
         "portada": false,
@@ -125,79 +125,37 @@
         "alt": ""
       },
       {
-        "src": "proyectos/gottapalooza/j%20(9).jpg",
+        "src": "proyectos/gottapalooza/loop-02.mov",
+        "tipo": "video",
+        "loop": true,
+        "portada": false,
+        "alt": ""
+      },
+      {
+        "src": "proyectos/gottapalooza/loop-03.mov",
+        "tipo": "video",
+        "loop": true,
+        "portada": false,
+        "alt": ""
+      },
+      {
+        "src": "proyectos/gottapalooza/loop-04.mov",
+        "tipo": "video",
+        "loop": true,
+        "portada": false,
+        "alt": ""
+      },
+      {
+        "src": "proyectos/gottapalooza/loop-09.mov",
+        "tipo": "video",
+        "loop": true,
+        "portada": false,
+        "alt": ""
+      },
+      {
+        "src": "proyectos/gottapalooza/lx.jpg",
         "tipo": "imagen",
         "loop": false,
-        "portada": false,
-        "alt": ""
-      },
-      {
-        "src": "proyectos/gottapalooza/j%20(10).jpg",
-        "tipo": "imagen",
-        "loop": false,
-        "portada": false,
-        "alt": ""
-      },
-      {
-        "src": "proyectos/gottapalooza/j%20(11).jpg",
-        "tipo": "imagen",
-        "loop": false,
-        "portada": false,
-        "alt": ""
-      },
-      {
-        "src": "proyectos/gottapalooza/loop-01.mp4",
-        "tipo": "video",
-        "loop": true,
-        "portada": false,
-        "alt": ""
-      },
-      {
-        "src": "proyectos/gottapalooza/loop-02.mp4",
-        "tipo": "video",
-        "loop": true,
-        "portada": false,
-        "alt": ""
-      },
-      {
-        "src": "proyectos/gottapalooza/loop-03.mp4",
-        "tipo": "video",
-        "loop": true,
-        "portada": false,
-        "alt": ""
-      },
-      {
-        "src": "proyectos/gottapalooza/loop-04.mp4",
-        "tipo": "video",
-        "loop": true,
-        "portada": false,
-        "alt": ""
-      },
-      {
-        "src": "proyectos/gottapalooza/loop-05.mp4",
-        "tipo": "video",
-        "loop": true,
-        "portada": false,
-        "alt": ""
-      },
-      {
-        "src": "proyectos/gottapalooza/loop-06.mp4",
-        "tipo": "video",
-        "loop": true,
-        "portada": false,
-        "alt": ""
-      },
-      {
-        "src": "proyectos/gottapalooza/loop-08.mp4",
-        "tipo": "video",
-        "loop": true,
-        "portada": false,
-        "alt": ""
-      },
-      {
-        "src": "proyectos/gottapalooza/loop-09.mp4",
-        "tipo": "video",
-        "loop": true,
         "portada": false,
         "alt": ""
       },
@@ -210,6 +168,20 @@
       },
       {
         "src": "proyectos/gottapalooza/m%20(2).jpg",
+        "tipo": "imagen",
+        "loop": false,
+        "portada": false,
+        "alt": ""
+      },
+      {
+        "src": "proyectos/gottapalooza/x.jpg",
+        "tipo": "imagen",
+        "loop": false,
+        "portada": false,
+        "alt": ""
+      },
+      {
+        "src": "proyectos/gottapalooza/xx.jpg",
         "tipo": "imagen",
         "loop": false,
         "portada": false,
@@ -636,7 +608,7 @@
         "alt": ""
       },
       {
-        "src": "proyectos/visuales-superlocal/10-loop-IMG_9488.mp4",
+        "src": "proyectos/visuales-superlocal/10-loop-IMG_9488.mov",
         "tipo": "video",
         "loop": true,
         "portada": false,
