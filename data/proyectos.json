@@ -1,7 +1,7 @@
 [
   {
     "slug": "amor-a-las-flores",
-    "titulo": "Amor a las flores",
+    "titulo": "Instalación interactiva - Amor a las flores",
     "anio": "2026",
     "orden": -1,
     "oculto": false,
@@ -75,7 +75,7 @@
   },
   {
     "slug": "gottapalooza",
-    "titulo": "Escenografía para festival",
+    "titulo": "Escenografía - Festival de música",
     "anio": "2026",
     "orden": 0,
     "oculto": false,
@@ -90,7 +90,21 @@
     "previewMobile": "",
     "media": [
       {
-        "src": "proyectos/gottapalooza/aa.jpg",
+        "src": "proyectos/gottapalooza/_1156661v2.jpg",
+        "tipo": "imagen",
+        "loop": false,
+        "portada": false,
+        "alt": ""
+      },
+      {
+        "src": "proyectos/gottapalooza/_1156665.jpg",
+        "tipo": "imagen",
+        "loop": false,
+        "portada": false,
+        "alt": ""
+      },
+      {
+        "src": "proyectos/gottapalooza/_1156669.jpg",
         "tipo": "imagen",
         "loop": false,
         "portada": false,
@@ -270,7 +284,7 @@
   },
   {
     "slug": "luminarias-ceramica",
-    "titulo": "Luminarias en cerámica",
+    "titulo": "Portales - Luminarias en cerámica",
     "anio": "2024-2025",
     "orden": 2,
     "oculto": false,
